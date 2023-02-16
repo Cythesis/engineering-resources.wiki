@@ -1,6 +1,6 @@
 # Drawing Process
 * Lie
-* * sd
+ * sd
 
 # AR standards
 
