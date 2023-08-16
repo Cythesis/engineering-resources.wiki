@@ -6,5 +6,4 @@
 | ------------- | ------------- |
 | Pneumatic  | SMC  |
 | Pneumatic  | Festo |
-| Pneumatic  | SMC  |
-| Pneumatic  | Festo |
+| Pneumatic  | Metalworks |
