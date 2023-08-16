@@ -4,6 +4,5 @@
 
 | Item | Supplier |
 | ------------- | ------------- |
-| Pneumatic  | SMC  |
-| Pneumatic  | Festo |
-| Pneumatic  | Metalworks |
+| Pneumatic  | SMC, Festo, Metalworks  |
+| Cable Management | IGUS |
