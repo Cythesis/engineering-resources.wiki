@@ -5,4 +5,4 @@
 | Item | Supplier |
 | ------------- | ------------- |
 | Pneumatic  | SMC  |
-| Pneumatic  | Festo  |
+| Pneumatic  | Festo |
