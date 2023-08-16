@@ -4,5 +4,5 @@
 
 | Item | Supplier |
 | ------------- | ------------- |
-| Pneumatic  | SMC, Festo, Metalworks  |
+| Pneumatic  | [SMC](https://www.smcworld.com/webcatalog/en-jp/air-cylinders), Festo, Metalworks  |
 | Cable Management | IGUS |
