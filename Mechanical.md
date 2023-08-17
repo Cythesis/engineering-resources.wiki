@@ -1,3 +1,14 @@
+# Technical
+
+## Engineering Drawings
+
+Engineering drawing process for minimal errors:
+1. Insert views and automated centerlines (for holes and slots)
+2. Dimension in following order: Overall -> cut features and fillets -> hole dim and quantity
+3. Align dimensions lines
+4. For BOM, ensure balloons and BOM are included
+5. For sheet metal, ensure flat pattern is included with bend lines, centermarks and notes
+
 # Procurement
 
 ## Suppliers
@@ -7,3 +18,5 @@
 | Cable Management | [IGUS](https://www.igus.com.au/)|
 | Pneumatic        | [SMC](https://www.smcworld.com/webcatalog/en-jp/air-cylinders), [Festo](https://www.festo.com/au/en/c/products-id_pim1/)|
 | Sensors          | [IFM](https://www.ifm.com/au/en), [Banner Engineering](https://www.bannerengineering.com/us/en.html)|
+
+
