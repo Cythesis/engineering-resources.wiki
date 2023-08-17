@@ -1,5 +1,9 @@
 # Technical
 
+## Sheet Metal
+
+![Table for sheet metal standard size](https://ibb.co/kmkmB30)
+
 ## Engineering Drawings
 
 Engineering drawing process for minimal errors:
