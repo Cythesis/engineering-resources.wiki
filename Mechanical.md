@@ -1,7 +1,7 @@
 # Technical
 
 ## Sheet Metal
-
+### Standard Thickness for Sheet Metal
 ![Table for sheet metal standard size](https://i.ibb.co/2ZmZh8P/Capture.png)
 
 ## Engineering Drawings
