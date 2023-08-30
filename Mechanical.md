@@ -7,7 +7,7 @@
 ### Best Practices
 | Practices | Notes|
 |------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| Minimum Distance from extruded hole to part edge | 3t|
+| Minimum distance from extruded hole to part edge | 3t|
 
 
 
