@@ -6,6 +6,7 @@
 
 ### Best Practices
 |Minimum distance from extruded hole to part edge | 3t |
+|dw|dw|
 
 
 ## Engineering Drawings
@@ -21,7 +22,7 @@ Engineering drawing process for minimal errors:
 
 ## Suppliers
 
-| Item             | Supplier                                                                                                                             |
+| Item             | Supplier |
 |------------------|--------------------------------------------------------------------------------------------------------------------------------------|
 | Cable Management | [IGUS](https://www.igus.com.au/)|
 | Pneumatic        | [SMC](https://www.smcworld.com/webcatalog/en-jp/air-cylinders), [Festo](https://www.festo.com/au/en/c/products-id_pim1/)|
