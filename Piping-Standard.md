@@ -10,6 +10,7 @@ In Australian piping systems, flanges are split into the classification Tables D
 <p align="center">
   <img width="200" src="https://www.ventilation-alnor.co.uk/assets/components/phpthumbof/cache/FLS-Flat-circular-flanges-for-round-ducts-and-fittings-Alnor.9dcbd1cde5c207599f649fa727bc80e711039.png">
 </p>
+
 * **Table D:** Specifies flanges for lower pressure applications.
 * **Table E:** Represents a higher pressure rating than Table D.
 * **Table F:** Specifies flanges for even higher pressure applications than Table E.
