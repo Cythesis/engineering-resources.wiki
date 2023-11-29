@@ -1,7 +1,14 @@
 This page assist users with the selection of pipes/CHS and its accessories.
 
 ## Pipes
+### Metal
 Catalogue for Pipe - Stainless and Carbon Steel : [Atlas Steel](https://www.atlassteels.com.au/documents/Pipe_Dimensions_chart_rev_Jan_2012.pdf)
+
+### PVC
+Australian Standards for PVC pressure pipes cover composition, dimensions, performance and marking requirements for pipes, fittings and joints. Pipes are designated by their nominal size (DN) and their nominal pressure rating or class at 20°C (PN).
+
+![Table of PVC Pipe Classes](https://i.ibb.co/SNPzG1g/Picture1.png)
+
 
 ## Accessories
 ### Flanges
