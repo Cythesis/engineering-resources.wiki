@@ -1,6 +1,6 @@
 ## Suppliers
-* [Valve Warehouse](https://www.valvewarehouseaustralia.com.au/) - PVC Pipe
-* [Bunnings](https://www.bunnings.com.au/search/products?page=1&q=pressure+pipe&sort=BoostOrder) - All Pipes
+* [Valve Warehouse](https://www.valvewarehouseaustralia.com.au/) - All Pipes
+* [Bunnings](https://www.bunnings.com.au/search/products?page=1&q=pressure+pipe&sort=BoostOrder) - PVC Pipe
 
 ## Pipes
 ### Metal
