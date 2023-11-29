@@ -21,5 +21,9 @@ Catalogue for Pipe - Flanges                    : [NPS](https://acrobat.adobe.co
 <img align="right" width="200" src="https://cdn11.bigcommerce.com/s-ja923qheku/images/stencil/1280x1280/products/161/713/fwa-removebg-preview_1__54400.1668470166.png?c=1">
 Adapters for tanks create an inlet or outlet connection on the surface of any tank, pressure vessel, or drum. Adapters with weld end allow for a permanent connection. Adapters with extension fit tightly into the hole, which keeps the fitting steady during welding.
 
+* Sealing Function: Bungs are used in manufacturing to create tight seals on containers or pipes, preventing leaks and contamination.
+* Material Diversity: They are made from various materials like rubber, plastic, and metal to suit different environmental and chemical requirements.
+* Wide Industrial Use: Bungs are essential in numerous industries for safe fluid storage and transport, particularly in chemical, pharmaceutical, and food and beverage sectors.
+
 
 
