@@ -23,7 +23,7 @@ Adapters for tanks create an inlet or outlet connection on the surface of any ta
 
 * Sealing Function: Bungs are used in manufacturing to create tight seals on containers or pipes, preventing leaks and contamination.
 * Material Diversity: They are made from various materials like rubber, plastic, and metal to suit different environmental and chemical requirements.
-* Wide Industrial Use: Bungs are essential in numerous industries for safe fluid storage and transport.
+* Wide Industrial Use: Bungs are essential in numerous industries for safe fluid storage/transport.
 
 
 
