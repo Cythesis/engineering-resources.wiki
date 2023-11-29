@@ -5,6 +5,7 @@ Catalogue for Pipe - Stainless and Carbon Steel : [Atlas Steel](https://www.atla
 
 ## Accessories
 ### Flanges
+![Image of Flange](https://banner2.cleanpng.com/20180606/ica/kisspng-s-p-j-general-contractor-flange-national-pipe-th-5b184d9ec5b2f5.0946234015283193908098.jpg)
 In Australian piping systems, flanges are split into the classification Tables D, E, and F. It plays a pivotal role in ensuring the safety and efficiency of fluid transport. These tables, outlined in standards like AS 2129, categorize flanges based on their **pressure ratings**, directly impacting their suitability for various applications.
 
 * **Table D:** Specifies flanges for lower pressure applications.
