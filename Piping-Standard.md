@@ -18,8 +18,7 @@ In Australian piping systems, flanges are split into the classification Tables D
 Catalogue for Pipe - Flanges                    : [NPS](https://acrobat.adobe.com/id/urn:aaid:sc:ap:0a238749-4a16-49d1-b679-1b487da526ad)
 
 ### Bungs
-Adapters for tanks create an inlet or outlet connection on the surface of any tank, pressure vessel, or drum. Adapters with weld end allow for a permanent connection. Adapters with extension fit tightly into the hole, which keeps the fitting steady during welding.<img align="right" width="200" src="https://cdn11.bigcommerce.com/s-ja923qheku/images/stencil/1280x1280/products/161/713/fwa-removebg-preview_1__54400.1668470166.png?c=1">
+Adapters for tanks create an inlet or outlet connection on the surface of any tank, pressure vessel, or drum. Adapters with weld end allow for a permanent connection. Adapters with extension fit tightly into the hole, which keeps the fitting steady during welding.
 
-<p align="center">
-  <img width="200" src="https://cdn11.bigcommerce.com/s-ja923qheku/images/stencil/1280x1280/products/161/713/fwa-removebg-preview_1__54400.1668470166.png?c=1">
-</p>
+<img align="right" width="200" src="https://cdn11.bigcommerce.com/s-ja923qheku/images/stencil/1280x1280/products/161/713/fwa-removebg-preview_1__54400.1668470166.png?c=1">
+
