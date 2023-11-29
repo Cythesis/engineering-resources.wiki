@@ -7,7 +7,7 @@ Catalogue for Pipe - Stainless and Carbon Steel : [Atlas Steel](https://www.atla
 ### PVC
 Australian Standards for PVC pressure pipes cover composition, dimensions, performance and marking requirements for pipes, fittings and joints. Pipes are designated by their nominal size (DN) and their nominal pressure rating or class at 20°C (PN).
 
-![Table of PVC Pipe Classes](https://i.ibb.co/SNPzG1g/Picture1.png)
+<img align="center" width="200" src="https://i.ibb.co/SNPzG1g/Picture1.png">
 
 
 ## Accessories
