@@ -1,4 +1,5 @@
-This page assist users with the selection of pipes/CHS and its accessories.
+## Suppliers
+[Valve Warehouse](https://www.valvewarehouseaustralia.com.au/)
 
 ## Pipes
 ### Metal
