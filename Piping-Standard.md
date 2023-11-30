@@ -17,7 +17,7 @@ Australian Standards for PVC pressure pipes cover composition, dimensions, perfo
 
 ## Accessories
 ### Flanges
-<img align="right" width="200" src="https://www.mcmaster.com/mvc/contents/gfx/imagecache/680/68095k122p1-c01d-digitall@halfx_637073602177692830.png?ver=imagenotfound">
+<img align="right" width="100" src="https://www.mcmaster.com/mvc/contents/gfx/imagecache/680/68095k122p1-c01d-digitall@halfx_637073602177692830.png?ver=imagenotfound">
 
 In Australian piping systems, flanges are split into the classification Tables D, E, and F. It plays a pivotal role in ensuring the safety and efficiency of fluid transport. These tables, outlined in standards like AS 2129, categorize flanges based on their **pressure ratings**, directly impacting their suitability for various applications.
 
