@@ -35,7 +35,7 @@ Adapters for tanks create an inlet or outlet connection on the surface of any ta
 * Material Diversity: They are made from various materials like rubber, plastic, and metal to suit different environmental and chemical requirements.
 * Wide Industrial Use: Bungs are essential for safe fluid storage/transport.
 
-## Hose Fitting
+### Hose Fitting
 Has one side threaded and one size barbed for hose fittings.
 
 
