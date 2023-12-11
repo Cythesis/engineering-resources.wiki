@@ -1,3 +1,19 @@
+## Table of Content
+
+1. [Suppliers](#suppliers)
+   - [Valve Warehouse](#valve-warehouse)
+   - [Bunnings](#bunnings)
+2. [Pipes](#pipes)
+   - [Metal](#metal)
+   - [PVC](#pvc)
+3. [Accessories](#accessories)
+   - [Flanges](#flanges)
+   - [Bungs](#bungs)
+   - [Hose Fitting](#hose-fitting)
+
+***
+
+
 ## Suppliers
 * [Valve Warehouse](https://www.valvewarehouseaustralia.com.au/) - All Pipes
 * [Bunnings](https://www.bunnings.com.au/search/products?page=1&q=pressure+pipe&sort=BoostOrder) - PVC Pipe
