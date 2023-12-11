@@ -1,15 +1,19 @@
 ## Table of Content
 
-1. [Suppliers](#suppliers)
-   - [Valve Warehouse](#valve-warehouse)
-   - [Bunnings](#bunnings)
-2. [Pipes](#pipes)
-   - [Metal](#metal)
-   - [PVC](#pvc)
-3. [Accessories](#accessories)
-   - [Flanges](#flanges)
-   - [Bungs](#bungs)
-   - [Hose Fitting](#hose-fitting)
+## <font color="#00FFFF">Table of Contents</font>
+
+1. ### <font color="#66CDAA">Suppliers</font>
+   - <font color="#ADD8E6">[Valve Warehouse](#valve-warehouse)</font>
+   - <font color="#ADD8E6">[Bunnings](#bunnings)</font>
+
+2. ### <font color="#66CDAA">Pipes</font>
+   - #### <font color="#ADD8E6">Metal</font>
+   - #### <font color="#ADD8E6">PVC</font>
+
+3. ### <font color="#66CDAA">Accessories</font>
+   - #### <font color="#ADD8E6">Flanges</font>
+   - #### <font color="#ADD8E6">Bungs</font>
+   - #### <font color="#ADD8E6">Hose Fitting</font>
 
 ***
 
