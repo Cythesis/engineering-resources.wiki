@@ -3,8 +3,8 @@
 ## <font color="#00FFFF">Table of Contents</font>
 
 1. ### <font color="#66CDAA">Suppliers</font>
-   - <font color="#ADD8E6">[Valve Warehouse](#valve-warehouse)</font>
-   - <font color="#ADD8E6">[Bunnings](#bunnings)</font>
+   - #### <font color="#ADD8E6">[Valve Warehouse](#valve-warehouse)</font>
+   - #### <font color="#ADD8E6">[Bunnings](#bunnings)</font>
 
 2. ### <font color="#66CDAA">Pipes</font>
    - #### <font color="#ADD8E6">Metal</font>
