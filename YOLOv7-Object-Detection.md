@@ -14,4 +14,14 @@ Download your images from your source of choice, alternatively, scrape the image
 pip install simple_image_download==0.4
 ```
 
+Then create a new python script and run:
+
+```python
+from simple_image_download import simple_image_download as simp
+response = simp.simple_image_download
+keywords = ["pigeons", "white pigeons"]
+for kw in keywords:
+   response().download(kw, 300)
+```
+
 3. 
