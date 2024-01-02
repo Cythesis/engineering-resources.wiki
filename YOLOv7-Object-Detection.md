@@ -26,7 +26,7 @@ curl -L -o yolov7-custom.zip https://codeload.github.com/WongKinYiu/yolov7/zip/r
 tar -xf yolov7-custom.zip -C .
 ren yolov7-main yolov7-custom
 del yolov7-custom.zip
-pip3 install -r yolov7-custom/requirement.txt
+pip3 install -r .\yolov7-custom\requirements.txt
 ```
 
 ### 3. Obtain images
