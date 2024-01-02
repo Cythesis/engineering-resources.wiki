@@ -50,7 +50,7 @@ Modify the keywords and images to download then run the file:
 python download_images.py
 ```
 
-In the project folder, create a folder named images and move all the obtained images to the folder.
+Move the all the images to ./train/images
 
 ### 4. Labeling the images
 
