@@ -23,6 +23,8 @@ mkdir train && mkdir train\images && mkdir train\labels && mkdir val && mkdir va
 
 ### 2. Download and setup YOLOv7
 
+Download the YOLO installation and unpack it in the project directory, then install its dependencies:
+
 ```cmd
 curl -L -o yolov7-custom.zip https://codeload.github.com/WongKinYiu/yolov7/zip/refs/heads/main
 tar -xf yolov7-custom.zip -C .
