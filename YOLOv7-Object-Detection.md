@@ -35,16 +35,19 @@ Download your images from your source of choice, alternatively, scrape the image
 
 ```cmd
 pip3 install simple_image_download==0.4
+echo keywords = ["pigeons", "white pigeons"] > download_images.py && ^
+echo images = 300 >> download_images.py && ^
+echo from simple_image_download import simple_image_download as simp  >> download_images.py && ^
+echo response = simp.simple_image_download  >> download_images.py && ^
+echo for kw in keywords:  >> download_images.py && ^
+echo     response().download(kw, images) >> download_images.py && ^
+notepad download_images.py
 ```
 
-Then create a new python script and run:
+Modify the keywords and images to download then run the file:
 
-```python
-from simple_image_download import simple_image_download as simp
-response = simp.simple_image_download
-keywords = ["pigeons", "white pigeons"]
-for kw in keywords:
-   response().download(kw, 300)
+```cmd
+python download_images.py
 ```
 
 In the project folder, create a folder named images and move all the obtained images to the folder.
