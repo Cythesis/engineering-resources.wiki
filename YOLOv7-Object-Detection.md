@@ -105,4 +105,16 @@ labelImg
 python train.py --workers 1 --device 0 --batch-size 8 --epochs 100 --img 640 640 --data data/custom_data.yaml --hyp data/hyp.scratch.custom.yaml --cfg cfg/training/yolov7-custom.yaml --name yolov7-custom --weights weight.pt
 ```
 
+To retrain the model, ensure to delete labels.cache from data\train and data\val before repeating step 4.
+
 ### 6. Testing model
+
+```cmd
+copy runs\train\yolov7_custom\weights\best.pt .\yolov7_custom.pt
+```
+
+To test, copy a random image from validation and paste it to the main folder and rename it 1.jpg for ease of use. Then run:
+
+```cmd
+python detect.py --weights yolov7_custom.pt --conf 0.5 --img-size 640 --source 1.jpg --view-img --no-trace
+```
