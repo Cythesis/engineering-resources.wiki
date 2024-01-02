@@ -5,9 +5,9 @@
 Create a project directory and create a virtual conda environment. And create folders for training.
 
 ```cmd
-conda create -n yolov7-custom python=3.9
-conda activate yolov7-custom
+conda create -n yolov7-custom python=3.9 && conda activate yolov7-custom
 mkdir E:\Work\Python\Tello\yolov7-custom
+E:
 cd E:\Work\Python\Tello\yolov7-custom
 mkdir -p train/images train/labels val/images val/labels
 ```
