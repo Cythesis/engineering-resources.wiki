@@ -39,5 +39,5 @@ labelImg
 * Then, click on change save dir, create a folder on the same directory as images called labels. Choose the "labels" folder as the save directory.
 * Underneath the "Save" option, if the option is not already set to YOLO, then set it to YOLO.
 * Now, click on Create RectBox and draw the bounding box on the object as accurate as possible, then type the label name, hit save or ctrl+s and click next image. 
-* Repeat this process until all the images have been annotated.
+* Repeat this process until all the images have been annotated. Then close the program.
 
