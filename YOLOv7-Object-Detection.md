@@ -4,6 +4,7 @@
 
 * Anaconda
 
+
 ### 1. Create a virtual environment
 
 Create a project directory and create a virtual conda environment. And create folders for training. In your **anaconda prompt**:
@@ -19,6 +20,7 @@ cd E:\Work\Python\Tello\yolov7-custom
 mkdir train && mkdir train\images && mkdir train\labels && mkdir val && mkdir val\images && mkdir val\labels
 ```
 
+
 ### 2. Download and setup YOLOv7
 
 ```cmd
@@ -28,6 +30,7 @@ ren yolov7-main yolov7-custom
 del yolov7-custom.zip
 pip3 install -r .\yolov7-custom\requirements.txt
 ```
+
 
 ### 3. Obtain images
 
@@ -51,6 +54,7 @@ python download_images.py
 ```
 
 Finally, **move the all the images** to ./train/images
+
 
 ### 4. Labeling the images
 
