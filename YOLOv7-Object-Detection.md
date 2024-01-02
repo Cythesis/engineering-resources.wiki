@@ -19,6 +19,8 @@ mkdir -p train/images train/labels val/images val/labels
 *  * Install all dependencies of the yolov7 package. In your Anaconda terminal, navigate to the yolov7-custom folder and run:
 
 ```cmd
+curl -L -o yolov7-custom.zip https://codeload.github.com/WongKinYiu/yolov7/zip/refs/heads/main
+tar -xf yolov7-custom.zip -C yolov7-custom
 pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 pip3 install -r requirement.txt
 ```
