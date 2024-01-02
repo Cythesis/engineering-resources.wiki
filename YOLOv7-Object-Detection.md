@@ -122,7 +122,7 @@ To retrain the model, ensure to delete labels.cache from data\train and data\val
 ### 6. Testing model
 
 ```cmd
-copy .\runs\train\yolov7_custom\weights\best.pt .\yolov7_custom.pt
+copy .\runs\train\yolov7-custom\weights\best.pt .\yolov7_custom.pt
 ```
 
 To test, copy a random image from validation and paste it to the main folder and rename it 1.jpg for ease of use. Then run:
