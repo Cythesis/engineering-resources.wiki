@@ -2,7 +2,7 @@
 
 ### 1. Create a virtual environment
 
-* Create a project directory and create a virtual conda environment. And create folders for training.
+Create a project directory and create a virtual conda environment. And create folders for training.
 
 ```cmd
 conda create -n yolov7_custom python=3.9
