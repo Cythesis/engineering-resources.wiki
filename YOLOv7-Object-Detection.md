@@ -12,7 +12,7 @@ conda activate yolov7-custom
 mkdir E:\Work\Python\Tello\yolov7-custom
 E:
 cd E:\Work\Python\Tello\yolov7-custom
-mkdir -p train/images train/labels val/images val/labels
+mkdir train/images train/labels val/images val/labels
 ```
 
 ### 2. Download and setup YOLOv7
