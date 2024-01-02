@@ -48,14 +48,14 @@ Standard (in notepad, change number of classes (nc) from 80 to 1):
 ```cmd
 copy cfg\training\yolov7.yaml cfg\training\yolov7-custom.yaml
 notepad cfg\training\yolov7-custom.yaml
-curl -L -o weights.pt https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7.pt
+curl -L -o weight.pt https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7.pt
 ```
 
 Tiny (in notepad, change number of classes (nc) from 80 to 1):
 ```cmd
 copy cfg\training\yolov7-tiny.yaml cfg\training\yolov7-custom.yaml
 notepad cfg\training\yolov7-custom.yaml
-curl -L -o weights.pt https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7-tiny.pt
+curl -L -o weight.pt https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7-tiny.pt
 ```
 
 
