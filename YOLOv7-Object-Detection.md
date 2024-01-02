@@ -97,9 +97,12 @@ labelImg
 * Underneath the "Save" option, if the option is not already set to YOLO, then set it to YOLO.
 * Now, click on Create RectBox and draw the bounding box on the object as accurate as possible, then type the label name, hit save or ctrl+s and click next image. 
 * Repeat this process until all the images have been annotated. Then close the program.
+* Cut ~15% of the images and labels and place them in their respective folder in val.
 
-### 5. Training
+### 5. Training model
 
 ```cmd
 python train.py --workers 1 --device 0 --batch-size 8 --epochs 100 --img 640 640 --data data/custom_data.yaml --hyp data/hyp.scratch.custom.yaml --cfg cfg/training/yolov7-custom.yaml --name yolov7-custom --weights weight.pt
 ```
+
+### 6. Testing model
