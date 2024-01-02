@@ -2,7 +2,7 @@
 
 ### 0. Prerequisites
 
-* Anaconda + Python
+* Anaconda
 
 ### 1. Create a virtual environment
 
