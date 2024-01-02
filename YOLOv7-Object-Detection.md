@@ -36,7 +36,26 @@ pip3 install cython>=0.29.21
 pip3 install sentencepiece
 cd .\yolov7-custom
 mkdir data\train && mkdir data\train\images && mkdir data\train\labels && mkdir data\val && mkdir data\val\images && mkdir data\val\labels
+copy data\coco.yaml data\custom_data.yaml
+notepad data\custom_data.yaml
+```
 
+In custom_data.yaml, delete first four lines. replace train and val with data\train and data\val respectively. Delete test, adjust number of classes (1) and edit the class name to desired.
+
+Next download the weights, standard weights can be used, alternatively tiny version can be used for weaker GPUs.
+
+Standard (in notepad, change number of classes (nc) from 80 to 1):
+```cmd
+copy cfg\training\yolov7.yaml cfg\training\yolov7-custom.yaml
+notepad cfg\training\yolov7-custom.yaml
+curl -L -o weights.pt https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7.pt
+```
+
+Tiny (in notepad, change number of classes (nc) from 80 to 1):
+```cmd
+copy cfg\training\yolov7-tiny.yaml cfg\training\yolov7-custom.yaml
+notepad cfg\training\yolov7-custom.yaml
+curl -L -o weights.pt https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7-tiny.pt
 ```
 
 
