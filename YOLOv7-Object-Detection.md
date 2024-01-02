@@ -29,6 +29,11 @@ tar -xf yolov7-custom.zip -C .
 ren yolov7-main yolov7-custom
 del yolov7-custom.zip
 pip3 install -r .\yolov7-custom\requirements.txt
+pip3 install FuzzyTM>=0.4.0
+pip3 install blosc2~=2.0.0
+pip3 install cython>=0.29.21
+pip3 install sentencepiece
+
 ```
 
 
