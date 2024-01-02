@@ -1,4 +1,6 @@
 ## Training Custom Dataset
 
-1. Create a virtual environment 
-   a conda create -n yolov7_custom python=3.9
+1. Create a virtual environment:
+'''
+conda create -n yolov7_custom python=3.9
+'''
