@@ -1,5 +1,9 @@
 ## Training Custom Dataset
 
+### 0. Prerequisites
+
+* Anaconda + Python
+
 ### 1. Create a virtual environment
 
 Create a project directory and create a virtual conda environment. And create folders for training. In your **anaconda prompt**:
