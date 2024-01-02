@@ -14,10 +14,9 @@ conda create -n yolov7-custom python=3.9
 ```
 ```cmd
 conda activate yolov7-custom
-mkdir E:\Work\Python\Tello\yolov7-custom
+mkdir E:\Work\Python
 E:
-cd E:\Work\Python\Tello\yolov7-custom
-mkdir train && mkdir train\images && mkdir train\labels && mkdir val && mkdir val\images && mkdir val\labels
+cd E:\Work\Python
 ```
 
 
@@ -35,6 +34,8 @@ pip3 install FuzzyTM>=0.4.0
 pip3 install blosc2~=2.0.0
 pip3 install cython>=0.29.21
 pip3 install sentencepiece
+cd .\yolov7-custom
+mkdir data\train && mkdir data\train\images && mkdir data\train\labels && mkdir data\val && mkdir data\val\images && mkdir data\val\labels
 
 ```
 
