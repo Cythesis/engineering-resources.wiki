@@ -25,6 +25,7 @@ mkdir train && mkdir train\images && mkdir train\labels && mkdir val && mkdir va
 curl -L -o yolov7-custom.zip https://codeload.github.com/WongKinYiu/yolov7/zip/refs/heads/main
 tar -xf yolov7-custom.zip -C .
 ren yolov7-main yolov7-custom
+del yolov7-custom.zip
 pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 pip3 install -r requirement.txt
 ```
