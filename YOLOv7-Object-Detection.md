@@ -40,7 +40,19 @@ copy data\coco.yaml data\custom_data.yaml
 notepad data\custom_data.yaml
 ```
 
-In custom_data.yaml, delete first four lines. replace train and val with `./data/train' and './data/val' respectively. Delete test, adjust number of classes (1) and edit the class name to desired.
+In custom_data.yaml, replace it with this:
+
+```
+# train and val data as 1) directory: path/images/, 2) file: path/images.txt, or 3) list: [path1/images/, path2/images/]
+train: ./data/train 
+val: ./data/val
+
+# number of classes
+nc: 1
+
+# class names
+names: [ 'put_your_class_here' ]
+```
 
 Next download the weights, standard weights can be used, alternatively tiny version can be used for weaker GPUs.
 
