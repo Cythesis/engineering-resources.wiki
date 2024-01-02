@@ -21,10 +21,6 @@ mkdir train && mkdir train\images && mkdir train\labels && mkdir val && mkdir va
 
 ### 2. Download and setup YOLOv7
 
-*  Download YOLOv7 [here](https://codeload.github.com/WongKinYiu/yolov7/zip/refs/heads/main).
-*  Extract YOLOv7 to the project folder and rename it to yolov7-custom.
-*  * Install all dependencies of the yolov7 package. In your Anaconda terminal, navigate to the yolov7-custom folder and run:
-
 ```cmd
 curl -L -o yolov7-custom.zip https://codeload.github.com/WongKinYiu/yolov7/zip/refs/heads/main
 tar -xf yolov7-custom.zip -C .
