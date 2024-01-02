@@ -1,12 +1,16 @@
 ## Training Custom Dataset
 
 ### 1. Create a virtual environment
+
+* Create a project directory and create a virtual conda environment. And create folders for training.
+
 ```cmd
 conda create -n yolov7_custom python=3.9
 conda activate yolov7_custom
+mkdir E:\Work\Python\Tello\yolov7-custom
+cd E:\Work\Python\Tello\yolov7-custom
+mkdir -p train/images train/labels val/images val/labels
 ```
-
-* Create a project directory in a location of your choice. And inside it, two folder named images and labels.
 
 ### 2. Download and setup YOLOv7
 
