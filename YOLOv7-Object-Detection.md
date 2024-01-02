@@ -117,4 +117,7 @@ To test, copy a random image from validation and paste it to the main folder and
 
 ```cmd
 python detect.py --weights yolov7_custom.pt --conf 0.5 --img-size 640 --source 1.jpg --view-img --no-trace
+start .\runs\detect\exp\1.jpg
 ```
+
+
