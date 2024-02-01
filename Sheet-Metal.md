@@ -1,5 +1,5 @@
 ### Standard Thickness for Sheet Metal
-![Table for sheet metal standard size](https://i.ibb.co/2ZmZh8P/Capture.png)
+![Table for sheet metal standard size](https://fractory.com/wp-content/uploads/2019/10/Standard-Sheet-Metal-Thickness-Table.jpg.webp)
 
 ### Best Practices
 | Practices | Notes|
