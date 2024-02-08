@@ -1,4 +1,4 @@
-## A
+# A
 | Acronym | Meaning | Description |
 | ------- | ------- | ----------- |
 | AC | across corners | Commonly used when measuring the corners of a hex drive, such as a hex nut. |
@@ -24,7 +24,7 @@
 | AVG | average | |
 | AWG | American Wire Gauge | |
 
-## B
+# B
 
 | Acronym | Meaning | Description |
 | ------- | ------- | ----------- |
