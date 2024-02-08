@@ -23,3 +23,19 @@
 | ASTM | Formerly the American Society for Testing and Materials; now ASTM International | Maintains technical standards, especially regarding materials science and engineering and metrology. |
 | AVG | average | |
 | AWG | American Wire Gauge | |
+
+## B
+
+| Acronym | Meaning | Description |
+| ------- | ------- | ----------- |
+| BASIC | basic dimension | A basic dimension is one that is the theoretical value without any tolerance range. It does not serve as an acceptance criterion. It is thus similar in some respects to a reference dimension. The reason why a basic dimension does not carry a tolerance is that its actual value will fall (acceptably) wherever it is put by other features' actual values, where the latter features are the ones with tolerances defined. A common and simple example is hole location: If a hole's centerpoint location has a position tolerance, then the centerpoint's coordinates do not need (and should not have) separate tolerances applied to them. Thus they are instead given as basic dimensions. In modern practice basic dimensions have a rectangular box around them, or sometimes the word "BASIC". |
+| BC or B.C. | bolt circle | |
+| BCD or B.C.D. | bolt circle diameter | |
+| BHC | bolt hole circle | Same definition as the bolt circle diameter |
+| BHCS | button head cap screw | Like an SHCS but with a button head. |
+| BHN | Brinell hardness number | |
+| BoM or BOM | bill of materials | Also called a list of materials (LM or L/M). Overlaps a lot in concept with a parts list (PL or P/L). There is no consistently enforced distinction between an L/M, a BoM, or a P/L. |
+| BoP or BOP | bought out part | A part which is outsourced from an external supplier, or "bought out". |
+| BP, B/P | blueprint | "per B/P" = "per drawing" |
+| BRZ | bronze | |
+| BSC | basic dimension | See basic dimension info above. |
