@@ -15,5 +15,13 @@ Durability + Corrosion Resistance. Essential for building long-lasting structure
 | Thickness      | 0.55 to 3mm |
 | Applications      | Construction, automotive, and industrial applications |
 
+# Costs
+Costing via Edcon Steel, last updated 22.05.24.
+
+| Size | Value|
+|-------------------------------|------------------------------------------------------------------------------------------|
+| 1220 x 2440mm @ 1mm | $69.21 |
+| 1220 x 2440mm @ 2mm | $142.07 |
+| 1220 x 2440mm @ 3mm | $214.73 |
 
 # Applications
