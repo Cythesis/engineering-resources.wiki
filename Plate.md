@@ -6,7 +6,7 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 | Types | Description|
 |------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Stainless Steel | Corrosion resistant, premium steel |
-| [Mild Steel Plate](https://github.com/Cythesis/engineering-resources/wiki/Mild-Steel-Sheet) | Affordable |
+| [[Mild Steel Plate]]| Affordable |
 | Aluminium | Light-weight |
 | Copper | Electrical conductive |
 
