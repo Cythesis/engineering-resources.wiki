@@ -1,4 +1,4 @@
-Strong, light-weight [sheet](https://github.com/Cythesis/engineering-resources/wiki/Sheets-(Material)).
+Strong, light-weight [[Sheets (Material)]].
 
 # Specifications
 
