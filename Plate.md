@@ -1,6 +1,6 @@
 Raw material, consist of standard sizes and thickness. Often processed through laser cutting and bending to produce brackets.
 
-# Types of Sheets
+# Types of Plates
 
 ## Metals
 | Types | Description|
