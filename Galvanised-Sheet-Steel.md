@@ -2,6 +2,9 @@ Durability + Corrosion Resistance. Essential for building long-lasting structure
 
 # Types of galvanised steel
 
+| Hot-Dip Galvanized Steel      | Steel is submerged in molten zinc, creating a thick, durable coating.                    |
+| Electro-Galvanized Steel      | Steel is coated with zinc using an electrochemical process, resulting in a thinner, uniform layer. |
+
 # Specifications
 
 # Applications
