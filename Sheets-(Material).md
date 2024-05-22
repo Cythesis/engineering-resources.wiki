@@ -1,5 +1,26 @@
 Raw material, consist of standard sizes and thickness. Often processed through laser cutting and bending to produce brackets.
 
+# Types of Sheets
+
+## Metals
+| Types | Description|
+|------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Stainless Steel | Corrosion resistant, premium steel |
+| Mild Steel | Affordable |
+| Aluminium | Light-weight |
+| Copper | Electrical conductive |
+
+## Plastics
+
+## Wood
+
+## Composites
+
+## Others
+
+
+
+
 # Standard Thickness for Sheet Metal
 ![Table for sheet metal standard size](https://fractory.com/wp-content/uploads/2019/10/Standard-Sheet-Metal-Thickness-Table.jpg.webp)
 
