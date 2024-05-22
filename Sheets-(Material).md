@@ -6,10 +6,10 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 | Types | Description|
 |------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Stainless Steel | Corrosion resistant, premium steel |
-| <a href="https://github.com/Cythesis/engineering-resources/wiki/Mild-Steel-Sheet" style="text-decoration: none;">Your Link Text</a> | Affordable |
+| [Mild Steel](https://github.com/Cythesis/engineering-resources/wiki/Mild-Steel-Sheet) | Affordable |
 | Aluminium | Light-weight |
 | Copper | Electrical conductive |
-[Mild Steel](https://github.com/Cythesis/engineering-resources/wiki/Mild-Steel-Sheet)
+
 ## Plastics
 
 ## Wood
