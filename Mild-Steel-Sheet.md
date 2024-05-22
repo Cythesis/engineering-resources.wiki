@@ -10,20 +10,4 @@ Versatile + Cost-Effective. Low carbon content makes it easy to weld, form, and 
 | Low Carbon Mild Steel|Highly Ductile + Easy to Work. Low carbon content ensures high malleability and ease of fabrication. Used in wire products, pipes, and certain structural beams. |
 | High Carbon Mild Steel| Increased Strength + Hardness. Higher carbon content offers more strength and hardness, suitable for cutting tools and high-strength wire.|
 
-# Specifications
-
-| Spec      | Value|
-|-------------------------------|------------------------------------------------------------------------------------------|
-| Cost @ 3mm | $56.71 per m<sup>2</sup>| 
-| Sizes | 1220 x 2440, 1500 x 3000, 1220 x 3050, 1220 x 3660, 1220 x 3700, 1200 x 2440|
-| Thickness      | 0.55 to 3mm |
-| Applications      | Construction, automotive, and industrial applications |
-
-# Costs
-Costing via Edcon Steel, last updated 22.05.24.
-
-| Size | Value|
-|-------------------------------|------------------------------------------------------------------------------------------|
-| 1200 x 2400mm @ 3mm | $163.34 |
-
-# Applications
+# Comparison
