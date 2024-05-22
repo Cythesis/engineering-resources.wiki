@@ -11,7 +11,8 @@ Durability + Corrosion Resistance. Essential for building long-lasting structure
 
 | Spec      | Value|
 |-------------------------------|------------------------------------------------------------------------------------------|
-| Thickness      | 0.5 to 3mm |
+| Standard Sizes | 2440 x 1220|
+| Thickness      | 0.55 to 3mm |
 | Applications      | Construction, automotive, and industrial applications |
 
 
