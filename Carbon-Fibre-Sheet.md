@@ -1,4 +1,4 @@
-Strong, light-weight [[Sheets]].
+A strong, light-weight [[Sheets]].
 
 # Specifications
 
