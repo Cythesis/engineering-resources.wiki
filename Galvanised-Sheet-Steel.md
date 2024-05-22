@@ -9,4 +9,10 @@ Durability + Corrosion Resistance. Essential for building long-lasting structure
 
 # Specifications
 
+| Spec      | Value|
+|-------------------------------|------------------------------------------------------------------------------------------|
+| Thickness      | 0.5 to 3mm |
+| Applications      | Construction, automotive, and industrial applications |
+
+
 # Applications
