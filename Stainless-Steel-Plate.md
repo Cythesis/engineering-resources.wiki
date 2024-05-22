@@ -1,3 +1,5 @@
+SS304 Stainless Steel
+
 # Specifications
 
 | Spec      | Value|
