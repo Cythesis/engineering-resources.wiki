@@ -12,6 +12,8 @@ Durability + Corrosion Resistance. Essential for building long-lasting structure
 | Hot-Dip Galvanized Steel   | Steel is submerged in molten zinc, creating a thick, durable coating.                        |
 | Electro-Galvanized Steel   | Steel is coated with zinc using an electrochemical process, resulting in a thinner, uniform layer. |
 
+| Hot-Dip Galvanized Steel   | Steel is submerged in molten zinc, creating a thick, durable coating.                        |
+| Electro-Galvanized Steel   | Steel is coated with zinc using an electrochemical process, resulting in a thinner, uniform layer. |
 
 
 # Specifications
