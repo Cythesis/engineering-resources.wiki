@@ -1,3 +1,5 @@
+Strong, light-weight sheet.
+
 # Specifications
 
 | Spec      | Value|
