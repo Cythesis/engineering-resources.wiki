@@ -15,7 +15,9 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 ## Wood
 
 ## Composites
-
+| Types | Description|
+|------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| [[Carbon Fibre Sheet]] | Premium light-weight material |
 ## Others
 
 
