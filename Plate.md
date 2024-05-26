@@ -9,6 +9,7 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 | [[Mild Steel Plate]]| $56.71 |Affordable |
 | Aluminium | $91.2 | Light-weight, higher strength weight ratio but lower strength|
 
+For comparison, a mild steel shs 75x75x3 cost $20 per meter
 
 ## Plastics
 
