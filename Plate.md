@@ -6,7 +6,7 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 | Types | Cost per m<sup>2</sup>|Description|
 |------------------|--|---------------------------------------------------------------------------------------------------------------------------|
 | [[Stainless Steel Plate]] | $170.72 |Corrosion resistant, premium steel |
-| [[Mild Steel Plate]]| 1|Affordable |
+| [[Mild Steel Plate]]| $56.71 |Affordable |
 | Aluminium | 1|Light-weight |
 | Copper | 1|Electrical conductive |
 
