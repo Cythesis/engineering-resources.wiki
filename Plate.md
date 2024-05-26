@@ -3,7 +3,7 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 # Types of Plates
 
 ## Metals
-| Types | 1|Description|
+| Types | Cost per m<sup>2</sup>|Description|
 |------------------|--|---------------------------------------------------------------------------------------------------------------------------|
 | Stainless Steel |1 |Corrosion resistant, premium steel |
 | [[Mild Steel Plate]]| 1|Affordable |
