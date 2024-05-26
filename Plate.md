@@ -5,7 +5,7 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 ## Metals
 | Types | Cost per m<sup>2</sup>|Description|
 |------------------|--|---------------------------------------------------------------------------------------------------------------------------|
-| Stainless Steel |1 |Corrosion resistant, premium steel |
+| Stainless Steel | $170.72 |Corrosion resistant, premium steel |
 | [[Mild Steel Plate]]| 1|Affordable |
 | Aluminium | 1|Light-weight |
 | Copper | 1|Electrical conductive |
