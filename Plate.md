@@ -4,11 +4,11 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 
 ## Metals
 | Types | Description|
-|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Stainless Steel | Corrosion resistant, premium steel |
-| [[Mild Steel Plate]]| Affordable |
-| Aluminium | Light-weight |
-| Copper | Electrical conductive |
+|------------------|--|---------------------------------------------------------------------------------------------------------------------------|
+| Stainless Steel |1 |Corrosion resistant, premium steel |
+| [[Mild Steel Plate]]| 1|Affordable |
+| Aluminium | 1|Light-weight |
+| Copper | 1|Electrical conductive |
 
 ## Plastics
 
