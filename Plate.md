@@ -8,7 +8,7 @@ Raw material, consist of standard sizes and thickness. Often processed through l
 | [[Stainless Steel Plate]] | $170.72 |Corrosion resistant, premium steel |
 | [[Mild Steel Plate]]| $56.71 |Affordable |
 | Aluminium | $91.2 | Light-weight, higher strength weight ratio but lower strength|
-| Copper | 1|Electrical conductive |
+
 
 ## Plastics
 
