@@ -21,12 +21,6 @@ For comparison, a mild steel shs 75x75x3 cost $20 per meter
 | [[Carbon Fibre Plate]] | Premium light-weight material |
 ## Others
 
-
-
-
-# Standard Thickness for Sheet Metal
-![Table for sheet metal standard size](https://fractory.com/wp-content/uploads/2019/10/Standard-Sheet-Metal-Thickness-Table.jpg.webp)
-
 # Tips and Tricks
 
 T1: For bended sheet metal, a larger tolerance between parts (2-5mm). For plain non-bended sheet metal, 0.5mm clearance each side is good.
