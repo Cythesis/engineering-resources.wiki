@@ -9,7 +9,8 @@ Sensor = circuit network signal.
 Regulator = constant combinator that caps pressure.
 Flow control valve = throughput limiter.
 
-## Components| Component | Description | Function |
+## Components
+| Component | Description | Function |
 |----------|----------|----------|
 | Air Compressor | Generates compressed air from atmospheric air. | Supplies the pneumatic system with pressurised air (typically 6–10 bar). |
 | Air Receiver Tank | Storage vessel for compressed air. | Buffers demand spikes and stabilises pressure. |
