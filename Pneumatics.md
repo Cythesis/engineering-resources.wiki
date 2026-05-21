@@ -1,13 +1,13 @@
 ## Terminology
 
-Air = your transport fluid.
-Pressure (bar) = how much “force potential” is stored.
-Flow rate (L/min) = throughput.
-Cylinder = assembler that converts air into linear motion.
-Valve = inserter or logic-controlled splitter.
-Sensor = circuit network signal.
-Regulator = constant combinator that caps pressure.
-Flow control valve = throughput limiter.
+* Air = your transport fluid.
+* Pressure (bar) = how much “force potential” is stored.
+* Flow rate (L/min) = throughput.
+* Cylinder = assembler that converts air into linear motion.
+* Valve = inserter or logic-controlled splitter.
+* Sensor = circuit network signal.
+* Regulator = constant combinator that caps pressure.
+* Flow control valve = throughput limiter.
 
 ## Components
 | Component | Description | Function |
