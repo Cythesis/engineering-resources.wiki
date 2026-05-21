@@ -13,7 +13,7 @@ Flow control valve = throughput limiter.
 | Component | Description | Function |
 |----------|----------|----------|
 | 🏭 Air Compressor | Generates compressed air from atmospheric air. | Supplies the pneumatic system with pressurised air (typically 6–10 bar). |
-| 🛢️ Air Receiver Tank | Storage vessel for compressed air. | Buffers demand spikes and stabilises pressure. |
+| 🛢️ Air Reservoir | Storage vessel for compressed air. | Buffers demand spikes and stabilises pressure. |
 | 🧹 Filter | Removes dust, water, and contaminants from compressed air. | Protects downstream components from contamination. |
 | 🎚️ Regulator | Adjustable pressure control device. | Maintains a constant downstream pressure. |
 | 🛢️ Lubricator | Adds a fine oil mist to the air stream. | Lubricates components that require oil. |
