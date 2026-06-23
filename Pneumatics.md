@@ -101,7 +101,7 @@
 | 🖥️ HMI | Human-Machine Interface. | Allows operator monitoring and control. |
 | 🧲 Solenoid Coil | Electromagnetic coil mounted on a valve. | Converts electrical energy into valve movement. |
 
-## Common Pneumatic System Calculations
+# Common Pneumatic System Calculations
 
 | Calculation | Used For | Formula / Rule | Short Description |
 |---|---|---|---|
