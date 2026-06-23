@@ -1,0 +1,1 @@
+![gd&t cheatsheet](https://i.redd.it/lrr74b3ydzfe1.png)
