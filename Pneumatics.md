@@ -100,3 +100,38 @@
 | 🧠 PLC | Programmable Logic Controller. | Executes automation logic. |
 | 🖥️ HMI | Human-Machine Interface. | Allows operator monitoring and control. |
 | 🧲 Solenoid Coil | Electromagnetic coil mounted on a valve. | Converts electrical energy into valve movement. |
+
+## Common Pneumatic System Calculations
+
+| Calculation | Used For | Formula / Rule | Short Description |
+|---|---|---|---|
+| Cylinder extend force | Checking cylinder push force | `F = P × A` | Calculates the theoretical force produced when the cylinder extends. |
+| Cylinder retract force | Checking cylinder pull force | `F = P × (A - Arod)` | Calculates pull force after subtracting the rod area from the piston area. |
+| Piston area | Cylinder force and air volume | `A = π × D² / 4` | Converts cylinder bore diameter into usable piston area. |
+| Rod area | Retract force calculation | `Arod = π × d² / 4` | Calculates the area taken up by the cylinder rod. |
+| Usable cylinder force | Real-world force allowance | `Usable force ≈ theoretical force × 0.7 to 0.85` | Allows for friction, pressure loss, seals, and mechanical inefficiency. |
+| Cylinder speed | Estimating extend/retract speed | `v = Q / A` | Calculates actuator speed from airflow and cylinder area. |
+| Cylinder movement time | Cycle timing | `Time = Stroke / Speed` | Estimates how long a cylinder takes to extend or retract. |
+| Cylinder air volume | Air used per stroke | `V = A × Stroke` | Calculates the compressed air volume needed to fill the cylinder chamber. |
+| Free air consumption | Compressor air demand | `Free air = Cylinder volume × Pressure ratio` | Converts compressed cylinder volume into normal/free air usage. |
+| Pressure ratio | Air consumption conversion | `Pressure ratio = (Gauge pressure + 1) / 1` | Converts gauge pressure into approximate absolute pressure ratio. |
+| Air consumption per cycle | Double-acting cylinder usage | `Air per cycle = extend air + retract air` | Adds the air used for both extend and retract strokes. |
+| Air consumption per minute | Compressor and supply sizing | `Air/min = Air per cycle × Cycles/min` | Estimates total air demand based on cycle rate. |
+| Compressor sizing | Selecting compressor capacity | `Required FAD ≥ total air demand + leakage + spare capacity` | Ensures the compressor can keep up with system demand. |
+| Spare compressor capacity | Allowing design margin | `Required supply ≈ calculated demand × 1.3 to 2.0` | Adds extra capacity for leaks, future changes, and peak demand. |
+| Reservoir sizing | Air buffer sizing | `Vtank = Q × t × Patm / (P1 - P2)` | Estimates tank size needed to supply air during pressure drops or demand spikes. |
+| Valve flow sizing | Selecting valves and tubing | `Q = A × v` | Calculates required flow to achieve a target cylinder speed. |
+| Free air flow through valve | Valve flow rating check | `Free air flow = compressed flow × pressure ratio` | Converts actuator flow demand into valve/compressor flow rating. |
+| Pressure drop allowance | Checking supply restriction | `Pressure drop should usually be < 10%` | Helps prevent undersized tubing, valves, filters, or fittings from slowing actuators. |
+| Vacuum suction force | Suction cup sizing | `F = ΔP × A` | Calculates theoretical holding force from vacuum pressure and cup area. |
+| Suction cup area | Vacuum force calculation | `A = π × D² / 4` | Calculates the effective area of a suction cup. |
+| Usable vacuum holding force | Safe vacuum lifting | `Usable force = theoretical force / safety factor` | Reduces theoretical suction force to allow for leaks, surface condition, and movement. |
+| Mass supported by force | Converting force to kg | `Mass = Force / 9.81` | Converts holding force in newtons into approximate supported mass in kg. |
+| Gripper holding force | Pneumatic gripper sizing | `Required force ≥ part weight × safety factor` | Checks that the gripper can hold the object securely. |
+| Gripper force with acceleration | Moving part handling | `Required force = m × (g + a) × safety factor` | Includes part mass, gravity, acceleration, and safety factor. |
+| Cylinder buckling check | Long-stroke push cylinders | `Actual push force < allowable buckling force` | Checks that a long cylinder rod will not bend under compression. |
+| Kinetic energy | End-of-stroke impact | `E = 0.5 × m × v²` | Estimates impact energy to decide if cushioning or shock absorbers are needed. |
+| Cycle time | Machine throughput | `Cycle time = extend time + dwell time + retract time + delays` | Calculates total time for one pneumatic cycle. |
+| Cycles per minute | Production rate | `Cycles/min = 60 / cycle time` | Converts cycle time into approximate throughput. |
+| Leak rate | Finding wasted air | `Leak rate = Vtank × (P1 - P2) / t` | Estimates air leakage from pressure drop over time. |
+| Safety factor | Design margin | `Required force = working force × safety factor` | Adds margin for friction, wear, misalignment, pressure loss, and unknowns. |
